@@ -45,7 +45,7 @@ PhoneService, MultipleLines, InternetService (DSL / Fiber optic / No), plus add-
 Contract (Month-to-month / One year / Two year), PaperlessBilling, PaymentMethod (4 types)
 
 ### Charges: 
-MonthlyCharges ($18.25–$118.75, avg $64.76) and TotalCharges — note TotalCharges is stored as string, with 11 blank values (new customers with tenure 0), so cast it and handle blanks before aggregating
+MonthlyCharges ($18.25–$118.75, avg $64.76) and TotalCharges
 
 ## Data cleaning
 Project
