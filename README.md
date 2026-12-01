@@ -79,12 +79,3 @@ Budget was to small and i hade to take away outlieyers
 
 ## References 
 
-1. SQL W3
-
-bild från yt video: https://www.youtube.com/watch?v=xXIIPsjMHI4
-
-<img width="602" height="433" alt="image" src="https://github.com/user-attachments/assets/dc2dc57b-9fa9-45e9-8bbe-08de79463f61" />
-
-
-https://www.youtube.com/watch?v=qnwXlqgAsGY
-
