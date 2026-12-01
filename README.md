@@ -11,18 +11,17 @@ Analyzed churn across 7,043 telecom customers using Databricks SQL and Power BI.
 
 ## Data source 
 frågor att svara på om datan:
-- Sources,
-- observations,
-- target,
-- period,
-- limitations
+- Sources
+https://github.com/IBM/telco-customer-churn-on-icp4d/blob/master/data/Telco-Customer-Churn.csv?utm_source=chatgpt.com
+- Observations
+- Target
+- Period
+- Limitations
 
 ## Tools
-- test
-- testhjej
+- SQL
 - Databricks
-- SSMS
-- Power BI 
+- Power BI
 
 ## About data
 ### Size & outcome
