@@ -6,10 +6,10 @@ Analyzed churn across 7,043 telecom customers using Databricks SQL and Power BI.
 - [Project Overview](#project-overview) 
 - [Recommentations](#recommentations) 
 
-### Project Overview
+## Project Overview
 
 
-### Data source 
+## Data source 
 frågor att svara på om datan:
 - Sources,
 - observations,
@@ -17,18 +17,43 @@ frågor att svara på om datan:
 - period,
 - limitations
 
-### Tools
+## Tools
 - test
 - testhjej
 - Databricks
 - SSMS
 - Power BI 
 
-### Data cleaning
+## About data
+### Size & outcome
+7,043 customers, 21 columns
+26.5% have churned (1,869 customers)
+
+### Identity: 
+customerID (unique key like "7590-VHVEG")
+
+### Demographics: 
+gender (Male/Female), SeniorCitizen (0/1 flag), Partner, Dependents (Yes/No)
+
+### Tenure: 
+months with the company, 0–72, avg 32.4
+
+### Services: 
+PhoneService, MultipleLines, InternetService (DSL / Fiber optic / No), plus add-ons (OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies), these show "No internet service" when there's no internet
+
+### Account: 
+Contract (Month-to-month / One year / Two year), PaperlessBilling, PaymentMethod (4 types)
+
+### Charges: 
+MonthlyCharges ($18.25–$118.75, avg $64.76) and TotalCharges — note TotalCharges is stored as string, with 11 blank values (new customers with tenure 0), so cast it and handle blanks before aggregating
+
+## Data cleaning
 Project
 
 
-### Data Analysis
+## Data Analysis
+
+
 
 Include some interesting code:
 
@@ -36,11 +61,11 @@ Include some interesting code:
 SELECT * from TEST
 ```
 
-### Result
+## Result
 
 The analysis results are summarized as following:
 
-### Recommentations
+## Recommentations
 Data to gather:
 - geografiskt område eller vilken konkurrent kunden gick till behöver du uppgifter om plats respektive ny leverantör. Detsamma gäller bransch och företagsstorlek.
 - För att skilja en frivillig uppsägning från exempelvis en misslyckad betalning behöver du uppsägningsorsaker eller betalningshistorik.
@@ -50,10 +75,10 @@ Rekommendation idag är att fokusera på kundgrupp... för att behålla den kund
 
 
 
-### Limitations 
+## Limitations 
 Budget was to small and i hade to take away outlieyers 
 
-### References 
+## References 
 
 1. SQL W3
 
