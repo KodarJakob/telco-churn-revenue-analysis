@@ -39,7 +39,7 @@ gender (Male/Female), SeniorCitizen (0/1 flag), Partner, Dependents (Yes/No)
 months with the company, 0–72, avg 32.4
 
 ### Services: 
-PhoneService, MultipleLines, InternetService (DSL / Fiber optic / No), plus add-ons (OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies), these show "No internet service" when there's no internet
+PhoneService, MultipleLines, InternetService (DSL / Fiber optic / No), plus add-ons (OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies), these show "Yes", "No" and "No internet service" when there's no internet
 
 ### Account: 
 Contract (Month-to-month / One year / Two year), PaperlessBilling, PaymentMethod (4 types)
