@@ -19,14 +19,31 @@ I analyzed 7,043 customers using SQL in Databricks and built a Power BI report t
 | Month-to-month × no dependents | 3,086 customers, 45.2% churn and approximately $102,533 in monthly charges associated with churn | Ranked first by this revenue measure in the broader pairwise comparison. |
 | Fiber optic × tenure of 0–12 months | 69.9% churn among 923 customers | Suggests investigating the early customer experience for fiber subscribers. |
 
-## Data source 
-frågor att svara på om datan:
-- Sources
-https://github.com/IBM/telco-customer-churn-on-icp4d/blob/master/data/Telco-Customer-Churn.csv?utm_source=chatgpt.com
-- Observations
-- Target
-- Period
-- Limitations
+## Why investigate month-to-month fiber customers?
+I first examined individual segments, then combined contract type with internet service. To challenge that initial focus, I extended the SQL analysis to all pairs of nine segment dimensions, excluding payment method × payment mode because payment mode is derived from payment method. This produces 35 variable pairs.
+
+Month-to-month customers without dependents had the largest revenue exposure. However, month-to-month fiber customers accounted for almost the same amount with **958 fewer customers.** Hence, with the industry in mind the Fiber and contract type also provide a concrete basis for testing a service or contract offer as that is areas where the company can make a change (whitch they can not do with customers without dependents).
+
+This supports investigating the group. The expected benefit and cost of retaining customers still need to be measured through a controlled test.
+
+
+## Data source and scope
+
+The project uses the IBM Telco Customer Churn CSV, with **7,043 customer records and 21 original columns**. Each record describes one customer, including a churn label, services, account details and charges.
+
+[View the source dataset in IBM's repository](https://github.com/IBM/telco-customer-churn-on-icp4d/blob/master/data/Telco-Customer-Churn.csv)
+
+| Data category | Examples |
+| --- | --- |
+| Customer identifier | customerID |
+| Demographics and household | Gender, senior citizen, partner, dependents |
+| Customer tenure | Months with the company, ranging from 0 to 72 |
+| Services | Internet service, phone service and service add-ons |
+| Account | Contract type, paperless billing and payment method |
+| Charges and outcome | MonthlyCharges, TotalCharges and Churn |
+
+The analysis uses a single snapshot. The supplied CSV contains no calendar dates or customer event history, so a dated reporting period and month-by-month trends cannot be reconstructed.
+
 
 ## Tools
 - SQL
@@ -85,6 +102,8 @@ Rekommendation idag är att fokusera på kundgrupp... för att behålla den kund
 
 
 ## Limitations 
+The data is only during one month with no dates bind to the customer (with that tyop of data you can do better conclustions
+
 Budget was to small and i hade to take away outlieyers 
 
 ## References 
