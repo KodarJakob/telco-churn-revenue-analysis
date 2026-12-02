@@ -9,8 +9,15 @@ I analyzed 7,043 customers using SQL in Databricks and built a Power BI report t
 - [Project Overview](#project-overview) 
 - [Recommentations](#recommentations) 
 
-## Project Overview
+## Key findings
 
+| Finding | Result | Business interpretation |
+| --- | --- | --- |
+| Overall customer churn | 1,869 of 7,043 customers, or 26.5% | Establishes the baseline for segment comparisons. |
+| Monthly charges associated with churn | $139,130.85, or 30.5% of all monthly charges in the snapshot | Customers who left accounted for a larger share of charges than of customers. |
+| Month-to-month × fiber optic | 2,128 customers, 54.6% churn and $100,482 in monthly charges associated with churn | A concentrated group for retention investigation. |
+| Month-to-month × no dependents | 3,086 customers, 45.2% churn and approximately $102,533 in monthly charges associated with churn | Ranked first by this revenue measure in the broader pairwise comparison. |
+| Fiber optic × tenure of 0–12 months | 69.9% churn among 923 customers | Suggests investigating the early customer experience for fiber subscribers. |
 
 ## Data source 
 frågor att svara på om datan:
