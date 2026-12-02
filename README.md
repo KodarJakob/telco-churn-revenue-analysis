@@ -1,6 +1,9 @@
-# telco-churn-revenue-analysis
-Analyzed churn across 7,043 telecom customers using Databricks SQL and Power BI. Month-to-month fiber customers made up 30.2% of the customer base and accounted for 72.2% of monthly revenue lost to churn.
+# Telco Customer Churn and Revenue Impact
+Which customer groups should a telecom provider investigate first to reduce churn-related revenue loss?
 
+I analyzed 7,043 customers using SQL in Databricks and built a Power BI report to connect customer churn with its revenue impact. The project follows the data from a raw customer table through cleaning, validation, segment analysis and a focused investigation of contract type and internet service.
+
+Month-to-month fiber customers represented 30.2% of the customer base and 72.2% of monthly charges associated with churn. I selected this group for deeper investigation because it combines substantial revenue exposure with a specific service and contract that a retention team could address.
 
 ## Table of Contents 
 - [Project Overview](#project-overview) 
