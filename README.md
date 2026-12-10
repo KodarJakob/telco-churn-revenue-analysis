@@ -17,7 +17,7 @@ I analyzed 7,043 customers using SQL in Databricks and built a Power BI report t
 | Monthly charges associated with churn | $139,130.85, or 30.5% of all monthly charges in the snapshot | Customers who left accounted for a larger share of charges than of customers. |
 | Month-to-month × fiber optic | 2,128 customers, 54.6% churn and $100,482 in monthly charges associated with churn | A concentrated group for retention investigation. |
 | Month-to-month × no dependents | 3,086 customers, 45.2% churn and approximately $102,533 in monthly charges associated with churn | Ranked first by this revenue measure in the broader pairwise comparison. |
-| Fiber optic × tenure of 0–12 months | 69.9% churn among 923 customers | Suggests investigating the early customer experience for fiber subscribers. |
+| Fiber optic × tenure of 0-12 months | 69.9% churn among 923 customers | Suggests investigating the early customer experience for fiber subscribers. |
 
 ## Why investigate month-to-month fiber customers?
 I first examined individual segments, then combined contract type with internet service. To challenge that initial focus, I extended the SQL analysis to all pairs of nine segment dimensions, excluding payment method × payment mode because payment mode is derived from payment method. This produces 35 variable pairs.
@@ -44,6 +44,33 @@ The project uses the IBM Telco Customer Churn CSV, with **7,043 customer records
 
 The analysis uses a single snapshot. The supplied CSV contains no calendar dates or customer event history, so a dated reporting period and month-by-month trends cannot be reconstructed.
 
+<details>
+<summary>Data columns</summary>
+
+### Size & outcome
+7,043 customers, 21 columns
+26.5% have churned (1,869 customers)
+
+### Identity: 
+customerID (unique key like "7590-VHVEG")
+
+### Demographics: 
+gender (Male/Female), SeniorCitizen (0/1 flag), Partner, Dependents (Yes/No)
+
+### Tenure: 
+months with the company, 0-72, avg 32.4
+
+### Services: 
+PhoneService, MultipleLines, InternetService (DSL/Fiber optic/No), plus add-ons (OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies), these show "No internet service" when there's no internet
+
+### Account: 
+Contract (Month-to-month/One year/Two year), PaperlessBilling, PaymentMethod (4 types)
+
+### Charges: 
+MonthlyCharges ($18.25-$118.75, avg $64.76) and TotalCharges, note TotalCharges is stored as string, with 11 blank values (new customers with tenure 0), so cast it and handle blanks before aggregating
+
+</details>
+
 ## Metric definitions
 
 - **Churn rate** is the number of customers labeled as churned divided by the number of customers in the selected group.
@@ -65,6 +92,16 @@ Customer groups overlap across different segment dimensions and variable pairs. 
 
 Using **Medallion architecture**: The pipeline follows Bronze → Silver → Gold → Power BI.
 
+### Data Modelling
+
+A star schema was considered but not implemented for this project.
+The dataset is a single snapshot with one row per customer and
+contains all the information needed for the analysis.
+
+Since the project focuses on a specific business problem and does
+not involve historical data or multiple data sources, keeping
+the data in one table was a simpler and more practical solution.
+
 ## Cleaning and validation
 The *Bronze-to-Silver* notebook cleans and prepares the raw customer data for further analysis. 
 Worth mentioning is that the data was pretty clean to begin with.
@@ -79,7 +116,6 @@ Worth mentioning is that the data was pretty clean to begin with.
 ### Data validation:
 - Compared row counts, churn counts and charge totals before and after the transformation.
 - Checked for missing values.
-- Validated payment method combinations.
 
 All 7,043 customer records were retained, and no outliers were removed.
 
@@ -191,16 +227,16 @@ customerID (unique key like "7590-VHVEG")
 gender (Male/Female), SeniorCitizen (0/1 flag), Partner, Dependents (Yes/No)
 
 ### Tenure: 
-months with the company, 0–72, avg 32.4
+months with the company, 0-72, avg 32.4
 
 ### Services: 
-PhoneService, MultipleLines, InternetService (DSL / Fiber optic / No), plus add-ons (OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies), these show "Yes", "No" and "No internet service" when there's no internet
+PhoneService, MultipleLines, InternetService (DSL/Fiber optic/No), plus add-ons (OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies), these show "Yes", "No" and "No internet service" when there's no internet
 
 ### Account: 
-Contract (Month-to-month / One year / Two year), PaperlessBilling, PaymentMethod (4 types)
+Contract (Month-to-month/One year/Two year), PaperlessBilling, PaymentMethod (4 types)
 
 ### Charges: 
-MonthlyCharges ($18.25–$118.75, avg $64.76) and TotalCharges
+MonthlyCharges ($18.25-$118.75, avg $64.76) and TotalCharges
 
 ## Data cleaning
 Project
