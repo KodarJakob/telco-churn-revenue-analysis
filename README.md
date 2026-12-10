@@ -140,13 +140,6 @@ Validation queries were used to check that customer counts, churn counts and cha
 [Silver to Gold](notebook/Silver%20to%20Gold_churned.sql)
 
 
-
-## SQL example
-
-This query shows how the contract and internet-service investigation connects group size, churn rate and revenue exposure.
-
-# NÅGON SQL QUERY HÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄR
-
 ## Power BI report
 
 ### Overview
