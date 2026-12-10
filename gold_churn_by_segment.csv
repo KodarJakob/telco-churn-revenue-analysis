@@ -1,0 +1,25 @@
+segment_type,segment_value,customer_count,pct_of_customer_base,churned_count,churn_rate_pct,avg_tenure_months,avg_monthly_charges,total_monthly_revenue,lost_monthly_revenue,pct_of_lost_monthly_revenue
+contract,Month-to-month,3875,55.0,1655,42.7,18,66.4,257294.15,120847.1,86.9
+contract,One year,1473,20.9,166,11.3,42,65.05,95816.6,14118.45,10.1
+contract,Two year,1695,24.1,48,2.8,56.7,60.77,103005.85,4165.3,3
+dependents,No dependents,4933,70.0,1543,31.3,29.8,67,330524.85,115376.5,82.9
+dependents,Has dependents,2110,30.0,326,15.5,38.4,59.52,125591.75,23754.35,17.1
+gender,Female,3488,49.5,939,26.9,32.2,65.2,227432.4,70248.55,50.5
+gender,Male,3555,50.5,930,26.2,32.5,64.33,228684.2,68882.3,49.5
+internet_service,Fiber optic,3096,44.0,1297,41.9,32.9,91.5,283284.4,114300.05,82.2
+internet_service,DSL,2421,34.4,459,19.0,32.8,58.1,140665.35,22529.2,16.2
+internet_service,No,1526,21.7,113,7.4,30.5,21.08,32166.85,2301.6,1.7
+partner,No partner,3641,51.7,1200,33.0,23.4,61.95,225541.75,85741.15,61.6
+partner,Has partner,3402,48.3,669,19.7,42,67.78,230574.85,53389.7,38.4
+payment_method,Electronic check,2365,33.6,1071,45.3,25.2,76.26,180345,84288.75,60.6
+payment_method,Mailed check,1612,22.9,308,19.1,21.8,43.92,70794.3,16803.6,12.1
+payment_method,Bank transfer,1544,21.9,258,16.7,43.7,67.19,103745.45,20091.9,14.4
+payment_method,Credit card,1522,21.6,232,15.2,43.3,66.51,101231.85,17946.6,12.9
+payment_mode,Manual,3977,56.5,1379,34.7,23.8,63.15,251139.3,101092.35,72.7
+payment_mode,Automatic,3066,43.5,490,16.0,43.5,66.85,204977.3,38038.5,27.3
+senior_citizen,Senior citizen,1142,16.2,476,41.7,33.3,79.82,91154.85,38419.6,27.6
+senior_citizen,Not senior,5901,83.8,1393,23.6,32.2,61.85,364961.75,100711.25,72.4
+tenure_band,0-12,2186,31.0,1037,47.4,4.7,56.1,122629.75,68954.25,49.6
+tenure_band,13-24,1024,14.5,294,28.7,18.4,61.36,62829.85,23081.65,16.6
+tenure_band,25-48,1594,22.6,325,20.4,36.2,65.93,105093.3,27462.5,19.7
+tenure_band,49-72,2239,31.8,213,9.5,63,73.95,165563.7,19632.45,14.1
