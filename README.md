@@ -119,7 +119,7 @@ Worth mentioning is that the data was pretty clean to begin with.
 
 All 7,043 customer records were retained, and no outliers were removed.
 
-[Bronze to Silver](Bronze%20to%20Silver_churned.sql)
+[Bronze to Silver](notebook/Bronze%20to%20Silver_churned.sql)
 
 
 ## Gold tables
@@ -137,7 +137,7 @@ All Gold tables use `CREATE OR REPLACE TABLE`, making it easy to rebuild them fr
 
 Validation queries were used to check that customer counts, churn counts and charge totals match the Silver layer. Additional checks ensured that each segment dimension includes all customers without double counting.
 
-[Silver to Gold](Silver%20to%20Gold_churned.sql)
+[Silver to Gold](notebook/Silver%20to%20Gold_churned.sql)
 
 
 
