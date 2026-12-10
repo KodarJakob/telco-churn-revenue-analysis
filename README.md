@@ -137,7 +137,7 @@ All Gold tables use `CREATE OR REPLACE TABLE`, making it easy to rebuild them fr
 
 Validation queries were used to check that customer counts, churn counts and charge totals match the Silver layer. Additional checks ensured that each segment dimension includes all customers without double counting.
 
-[Bronze to Silver](Silver%to%Gold_churned.sql)
+[Silver to Gold](Silver%20to%20Gold_churned.sql)
 
 
 
