@@ -13,8 +13,8 @@ I analyzed 7,043 customers using SQL in Databricks and built a Power BI report t
 - [Tools and workflow](#Tools-and-workflow) 
   - [Data Modelling decision](#Data-Modelling-decision)
 - [Cleaning and validation](#Cleaning-and-validation)
-  - [Data cleaning:](#Data-cleaning:) 
-  - [Data validation:](#Data-validation:) 
+  - [Data cleaning](#Data-cleaning) 
+  - [Data validation](#Data-validation) 
 - [Gold tables](#Gold-tables)
 - [Power BI report](#Power-BI-report) 
   - [Overview](#Overview)
@@ -122,14 +122,14 @@ the data in one table was a simpler and more practical solution.
 The *Bronze-to-Silver* notebook cleans and prepares the raw customer data for further analysis. 
 Worth mentioning is that the data was pretty clean to begin with.
 
-### Data cleaning:
+### Data cleaning
 - Converted TotalCharges from string to a numeric data type.
 - Found 11 customers with missing (null) TotalCharges and zero months of tenure. These values were set to 0.
 - Split payment method into payment type and an automatic payment indicator.
 - Converted binary values to booleans.
 - Renamed columns using snake_case for consistency.
 
-### Data validation:
+### Data validation
 - Compared row counts, churn counts and charge totals before and after the transformation.
 - Checked for missing values.
 
