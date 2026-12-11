@@ -14,7 +14,7 @@ I analyzed 7,043 customers using SQL in Databricks and built a Power BI report t
 | Finding | Result | Business interpretation |
 | --- | --- | --- |
 | Overall customer churn | 1,869 of 7,043 customers, or 26.5% | Establishes the baseline for segment comparisons. |
-| Monthly charges associated with churn | $139,130.85, or 30.5% of all monthly charges in the snapshot | Customers who left accounted for a larger share of charges than of customers. |
+| Monthly charges associated with churn | $139,130.85 of $456,116.6, or 30.5% of all monthly charges in the snapshot | Customers who left accounted for a larger share of charges than of customers. |
 | Month-to-month × fiber optic | 2,128 customers, 54.6% churn and $100,482 in monthly charges associated with churn | A concentrated group for retention investigation. |
 | Month-to-month × no dependents | 3,086 customers, 45.2% churn and approximately $102,533 in monthly charges associated with churn | Ranked first by this revenue measure in the broader pairwise comparison. |
 | Fiber optic × tenure of 0-12 months | 69.9% churn among 923 customers | Suggests investigating the early customer experience for fiber subscribers. |
@@ -107,8 +107,8 @@ The *Bronze-to-Silver* notebook cleans and prepares the raw customer data for fu
 Worth mentioning is that the data was pretty clean to begin with.
 
 ### Data cleaning:
-- Converted TotalCharges from text to a numeric data type.
-- Found 11 customers with missing TotalCharges and zero months of tenure. These values were set to 0.
+- Converted TotalCharges from string to a numeric data type.
+- Found 11 customers with missing (null) TotalCharges and zero months of tenure. These values were set to 0.
 - Split payment method into payment type and an automatic payment indicator.
 - Converted binary values to booleans.
 - Renamed columns using snake_case for consistency.
@@ -176,95 +176,12 @@ Customer feedback could also help determine whether customers are leaving due to
 ## Limitations and additional data
 
 - **Correlation vs. causation:** The analysis identifies patterns associated with churn but does not explain why customers leave.
-- **Historical data:** The dataset contains a single snapshot, making it impossible to analyze churn trends over time.
+- **Historical data:** The dataset contains a single snapshot, making it impossible to analyze churn trends over time, like MRR.
 - **Customer feedback:** Cancellation reasons, customer satisfaction and support interactions could provide a better understanding of why customers leave.
 - **Retention costs:** Campaign costs, discounts and profit margins are not available, making it difficult to evaluate the profitability of retention offers.
 - **Revenue history:** Customer signup dates, cancellation dates and historical monthly revenue would enable cohort analysis and MRR churn calculations.
 - **Market conditions:** Competitor pricing, offers and geographical information could provide additional context.
 
-## Reproducing the analysis
-
-1. Download the IBM Telco Customer Churn dataset linked above.
-2. Load the CSV into Databricks as `telco_customer_churn.ibm_data.customer_churn`. Keep `TotalCharges` as text during ingestion.
-3. Import and run `notebooks/01_bronze_to_silver.py` to clean and transform the raw data. Although exported as a Python file, the notebook uses SQL through `%sql`.
-4. Import and run `notebooks/02_silver_to_gold.sql` to create the analytical tables.
-5. Review the validation queries to verify data quality and consistency.
-6. Connect Power BI to the Gold tables using your Databricks connection and credentials.
-
-The source notebooks contain the data transformations, validation checks and analytical SQL queries. The screenshots above showcase the final Power BI report.
-
 ## Author
 
 **Jakob Hasselqvist Haglund**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## About data
-### Size & outcome
-7,043 customers, 21 columns
-26.5% have churned (1,869 customers)
-
-### Identity: 
-customerID (unique key like "7590-VHVEG")
-
-### Demographics: 
-gender (Male/Female), SeniorCitizen (0/1 flag), Partner, Dependents (Yes/No)
-
-### Tenure: 
-months with the company, 0-72, avg 32.4
-
-### Services: 
-PhoneService, MultipleLines, InternetService (DSL/Fiber optic/No), plus add-ons (OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies), these show "Yes", "No" and "No internet service" when there's no internet
-
-### Account: 
-Contract (Month-to-month/One year/Two year), PaperlessBilling, PaymentMethod (4 types)
-
-### Charges: 
-MonthlyCharges ($18.25-$118.75, avg $64.76) and TotalCharges
-
-## Data cleaning
-Project
-
-
-## Data Analysis
-
-
-
-Include some interesting code:
-
-```sql
-SELECT * from TEST
-```
-
-## Result
-
-The analysis results are summarized as following:
-
-## Recommentations
-Data to gather:
-- geografiskt område eller vilken konkurrent kunden gick till behöver du uppgifter om plats respektive ny leverantör. Detsamma gäller bransch och företagsstorlek.
-- För att skilja en frivillig uppsägning från exempelvis en misslyckad betalning behöver du uppsägningsorsaker eller betalningshistorik.
-- daterade kunduppgifter från före uppsägningen och en senare period där du kan kontrollera utfallet. Då kan man förutspå vilka kunder som kommer att lämna. Denna rapport kan bara beskriva observerat kundtapp.
-
-Rekommendation idag är att fokusera på kundgrupp... för att behålla den kundgruppen kan man ge erbjudanden och testa vidare med en A och B jämförelse.
-
-
-
-## Limitations 
-The data is only during one month with no dates bind to the customer (with that tyop of data you can do better conclustions
-
-Budget was to small and i hade to take away outlieyers 
-
-## References 
-
