@@ -12,12 +12,17 @@ I analyzed 7,043 customers using SQL in Databricks and built a Power BI report t
 - [Metric definitions](#Metric-definitions)
 - [Tools and workflow](#Tools-and-workflow) 
   - [Data Modelling decision](#Data-Modelling-decision)
-- [Metric definitions](#Metric-definitions)
-- [Tools and workflow](#Tools-and-workflow) 
-- [Recommentations](#recommentations) 
-- [Metric definitions](#Metric-definitions)
-- [Tools and workflow](#Tools-and-workflow) 
-- [Recommentations](#recommentations)
+- [Cleaning and validation](#Cleaning-and-validation)
+  - [Data cleaning](#Data-cleaning:) 
+  - [Data validation](#Data-validation:) 
+- [Gold tables](#Gold-tables)
+- [Power BI report](#Power-BI-report) 
+  - [Overview](#Overview)
+  - [Segment insights](#Segment-insights)
+  - [Contract and internet-service investigation](#Contract-and-internet-service-investigation) 
+- [Recommendations](#Recommendations)
+- [Limitations and additional data](#Limitations-and-additional-data)
+- [Author](#Author) 
 
   
 ## Key findings
