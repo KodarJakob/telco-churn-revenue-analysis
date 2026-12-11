@@ -7,7 +7,7 @@ I analyzed 7,043 customers using SQL in Databricks and built a Power BI report t
 
 ## Table of Contents 
 - [Key findings](#Key-findings) 
-- [Why investigate month-to-month fiber customers?](#Why-investigate-month-to-month-fiber-customers?) 
+  [Key findings](#why-investigate-month-to-month-fiber-customers)
 - [Project Overview](#project-overview) 
 - [Recommentations](#recommentations)
 - [Project Overview](#project-overview) 
