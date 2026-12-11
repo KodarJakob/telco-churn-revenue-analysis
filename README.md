@@ -146,12 +146,14 @@ Validation queries were used to check that customer counts, churn counts and cha
 
 Provides an overview of total customers, churn rate, monthly revenue lost and average monthly charges. A segment selector allows users to compare different customer groups and customers who churned versus those who stayed.
 
-!(images/Overview.png) 
+![Overview](images/Overview.png) 
+
 
 ### Segment insights
 
 Compares customer segments based on churn rate, monthly revenue lost and the number of churned customers. The tenure chart shows how long churned customers had been with the company.
-# BIIIIIIIIIIIIILLLLLDDD HÄÄÄÄÄÄÄÄR
+
+![Insights](images/Insights.png) 
 
 ### Contract and internet-service investigation
 
@@ -159,7 +161,7 @@ Compares all nine combinations of contract type and internet service to identify
 
 The report highlights month-to-month fiber optic customers, showing their share of the total customer base and monthly revenue lost to churn.
 
-# BIIIIIIIIIIIIILLLLLDDD HÄÄÄÄÄÄÄÄR
+![Revenue Loss by Contract and Internet Service](images/Revenue%20Loss%20by%20Contract%20and%20Internet%20Service.png) 
 
 ## Recommendations
 
