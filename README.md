@@ -11,7 +11,7 @@ I analyzed 7,043 customers using SQL in Databricks and built a Power BI report t
 - [Data source and scope](#Data-source-and-scope) 
 - [Metric definitions](#Metric-definitions)
 - [Tools and workflow](#Tools-and-workflow) 
-- - [Data Modelling decision](#Data-Modelling-decision)
+  - [Data Modelling decision](#Data-Modelling-decision)
 - [Metric definitions](#Metric-definitions)
 - [Tools and workflow](#Tools-and-workflow) 
 - [Recommentations](#recommentations) 
