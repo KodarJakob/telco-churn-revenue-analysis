@@ -45,7 +45,7 @@ The project uses the IBM Telco Customer Churn CSV, with **7,043 customer records
 The analysis uses a single snapshot. The supplied CSV contains no calendar dates or customer event history, so a dated reporting period and month-by-month trends cannot be reconstructed.
 
 <details>
-<summary>Data columns</summary>
+<summary>Data columns more in detail</summary>
 
 ### Size & outcome
 7,043 customers, 21 columns
@@ -146,7 +146,7 @@ Validation queries were used to check that customer counts, churn counts and cha
 
 Provides an overview of total customers, churn rate, monthly revenue lost and average monthly charges. A segment selector allows users to compare different customer groups and customers who churned versus those who stayed.
 
-# BIIIIIIIIIIIIILLLLLDDD HÄÄÄÄÄÄÄÄR
+!(images/Overview.png) 
 
 ### Segment insights
 
