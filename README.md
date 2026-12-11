@@ -8,11 +8,18 @@ I analyzed 7,043 customers using SQL in Databricks and built a Power BI report t
 ## Table of Contents 
 - [Key findings](#Key-findings)
 - [Why investigate month-to-month fiber customers?](#why-investigate-month-to-month-fiber-customers)
-- [Project Overview](#project-overview) 
-- [Recommentations](#recommentations)
-- [Project Overview](#project-overview) 
+- [Data source and scope](#Data-source-and-scope) 
+- [Metric definitions](#Metric-definitions)
+- [Tools and workflow](#Tools-and-workflow) 
+- - [Data Modelling decision](#Data-Modelling-decision)
+- [Metric definitions](#Metric-definitions)
+- [Tools and workflow](#Tools-and-workflow) 
 - [Recommentations](#recommentations) 
+- [Metric definitions](#Metric-definitions)
+- [Tools and workflow](#Tools-and-workflow) 
+- [Recommentations](#recommentations)
 
+  
 ## Key findings
 
 | Finding | Result | Business interpretation |
@@ -96,7 +103,7 @@ Customer groups overlap across different segment dimensions and variable pairs. 
 
 Using **Medallion architecture**: The pipeline follows Bronze → Silver → Gold → Power BI.
 
-### Data Modelling
+### Data Modelling decision
 
 A star schema was considered but not implemented for this project.
 The dataset is a single snapshot with one row per customer and
