@@ -6,6 +6,10 @@ I analyzed 7,043 customers using SQL in Databricks and built a Power BI report t
 **Month-to-month fiber customers represented 30.2% of the customer base and 72.2% of monthly charges associated with churn.** I selected this group for deeper investigation because it combines substantial revenue exposure with a specific service and contract that a retention team could address.
 
 ## Table of Contents 
+- [Key findings](#Key-findings) 
+- [Recommentations](#recommentations) 
+- [Project Overview](#project-overview) 
+- [Recommentations](#recommentations)
 - [Project Overview](#project-overview) 
 - [Recommentations](#recommentations) 
 
